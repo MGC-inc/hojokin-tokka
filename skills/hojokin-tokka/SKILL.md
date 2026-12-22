@@ -4,7 +4,7 @@ description: 林業、木材・木造建築、GX（省エネ・再エネ・脱�
 license: MIT
 ---
 
-# 業界特化の補助金さがし（林業・木材・GX）
+# 林業・木材・GXの補助金を探す
 
 TOKKAのMCP（ツール名 `find_matching_subsidies`、`search_subsidies`、`get_subsidy`、`upcoming_deadlines`、`list_coverage`）を使って候補を出し、公式ページで確かめてから答える。
 
@@ -13,7 +13,7 @@ TOKKAのMCP（ツール名 `find_matching_subsidies`、`search_subsidies`、`get
 TOKKAのツールが見つからなければ、サイトで接続リンクを発行してもらう。
 
 - Claude Code: `claude mcp add --transport http tokka <接続リンク>`
-- そのほか: サイトの「つなぎ方」を案内する
+- そのほか: サイトの「ChatGPTやClaudeとの接続方法」を案内する
 
 接続できるまでは、検索で見つけた国・自治体の公式ページだけを使い、データベースを使っていないことを伝える。
 

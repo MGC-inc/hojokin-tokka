@@ -2,7 +2,7 @@
 
 林業、木材・木造、GXで使える補助金を探す、AIエージェント用のスキルです。Claude Code、Codex、Cursor などで使えます。
 
-検索には [TOKKA](https://tokka.pages.dev) のMCPを使います。無料の接続リンクは、サイトの「つなぎ方」で発行できます。
+検索には [TOKKA](https://tokka.mgc-global01.com) のMCPを使います。無料の接続リンクは、サイトの「ChatGPTやClaudeとの接続方法」で発行できます。
 
 ## インストール
 
