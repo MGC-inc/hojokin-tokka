@@ -7,13 +7,13 @@
 ## インストール
 
 ```bash
-npx skills add jaydenbarnescs-tech/hojokin-tokka
+npx skills add MGC-inc/hojokin-tokka
 ```
 
 または
 
 ```bash
-gh skill install jaydenbarnescs-tech/hojokin-tokka hojokin-tokka
+gh skill install MGC-inc/hojokin-tokka hojokin-tokka
 ```
 
 ## 使い方
